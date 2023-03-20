@@ -48,7 +48,7 @@
 1. cLinux支持内核态Linux API和应用。（难）
 2. cLinux支持内核态运行sqlite/redis等Linux应用。（难）
 
-## 宏内核方面
+### 宏内核方面
 
 1. cLinux支持用户态Linux syscall和应用。（难）
 2. cLinux支持用户态运行sqlite/redis等Linux应用。（难）
